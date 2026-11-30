@@ -9,7 +9,7 @@
   <meta name="description" content="JSB Consulting hjelper små og mellomstore virksomheter i Innlandet og resten av Norge med KI, automatisering, integrasjoner, skreddersydd programvare og opplæring i KI. Faste priser, små steg og løsninger dere eier selv.">
   <link rel="canonical" href="https://jsbconsulting.no/">
   <meta property="og:title" content="JSB Consulting">
-  <meta property="og:description" content="Mindre manuelt arbeid, færre feil og bedre informasjonsflyt. Automatisering, integrasjoner og KI for små og mellomstore virksomheter.">
+  <meta property="og:description" content="Mindre rutinearbeid, mer tid til det som skaper verdi. Automatisering, KI og skreddersydd programvare for små og mellomstore virksomheter.">
   <meta property="og:url" content="https://jsbconsulting.no/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://jsbconsulting.no/og.png">
@@ -151,7 +151,10 @@
     .nav-cta { border: 1px solid var(--accent); color: var(--accent) !important; padding: 7px 16px; border-radius: 999px; }
     .price { display: inline-block; margin-top: 10px; font-size: .92rem; color: var(--accent); font-weight: 600; }
     .fineprint { margin: 28px 0 0; color: var(--muted); font-size: .92rem; max-width: 62ch; }
-    .examples { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+    .examples { display: grid; gap: 24px; grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 700px) { .examples { grid-template-columns: 1fr; } }
+    .proof { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .92rem; color: var(--muted); }
+    .proof li::before { content: "✓"; color: var(--accent); margin-right: 8px; }
     .example { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
     .example .tag { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-soft); }
     .example h3 { font-size: 1.2rem; margin: 6px 0 14px; }
@@ -221,10 +224,15 @@
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Automatisering og KI · Innlandet</p>
-          <h1>KI og automatisering for små og mellomstore virksomheter.</h1>
-          <p>Vi finner arbeidsoppgavene som stjeler tid, og løser dem med automatisering, integrasjoner, KI og skreddersydd programvare. I små steg, til fast pris, uten store IT-prosjekter.</p>
+          <h1>Mindre rutinearbeid. Mer tid til det som skaper verdi.</h1>
+          <p>Vi hjelper små og mellomstore virksomheter med å fjerne manuelle oppgaver ved hjelp av automatisering, KI og skreddersydd programvare. I små steg, uten store IT-prosjekter.</p>
           <a class="btn" href="#kontakt">Book en uforpliktende prat</a>
           <a class="link-quiet" href="#tjenester">Se tjenestene</a>
+          <ul class="proof">
+            <li>Fast pris per steg</li>
+            <li>Dere eier løsningen</li>
+            <li>Bygget på verktøy dere har</li>
+          </ul>
         </div>
         <figure class="landscape" aria-hidden="true">
           <svg viewBox="0 0 400 432" preserveAspectRatio="xMidYMid slice">
@@ -259,8 +267,8 @@
     <section id="hva" class="intro-personal">
       <div class="wrap">
         <p class="eyebrow">Hva vi gjør</p>
-        <h2>Mindre manuelt arbeid. Mer tid til det som betyr noe.</h2>
-        <p class="lede">Typiske oppgaver vi løser. Eksemplene er illustrasjoner, ikke kundehistorier.</p>
+        <h2>Slik kan det se ut i praksis</h2>
+        <p class="lede">Fire typiske oppgaver, slik de ofte løses i dag og med en løsning på plass. Eksemplene er illustrasjoner, ikke kundehistorier.</p>
         <div class="examples">
           <article class="example">
             <span class="tag">Økonomi</span>
@@ -286,6 +294,14 @@
               <dt>Med løsning</dt><dd>Registreres i CRM, kunden får svar og riktig person varsles.</dd>
             </dl>
           </article>
+          <article class="example">
+            <span class="tag">Drift</span>
+            <h3>Planlegging i regneark</h3>
+            <dl>
+              <dt>I dag</dt><dd>Oppdrag og folk planlegges i et regneark som bare én person har oversikt over.</dd>
+              <dt>Med løsning</dt><dd>Et enkelt program der alle ser plan, status og endringer, også på mobilen.</dd>
+            </dl>
+          </article>
         </div>
         <p class="note">Ikke alt trenger KI. Er vanlig automatisering enklere og rimeligere, anbefaler vi det.</p>
         <div class="tech">
@@ -301,6 +317,7 @@
       <div class="wrap">
         <p class="eyebrow">Tjenester</p>
         <h2>Små, tydelige steg</h2>
+        <p class="lede">Start med en kartlegging, eller gå rett på én konkret oppgave. Hvert steg har fast pris og et tydelig resultat.</p>
         <div class="services">
           <article class="service">
             <span class="no">01</span>
@@ -326,7 +343,7 @@
           <article class="service">
             <span class="no">04</span>
             <div>
-              <h3>Opplæring i KI</h3>
+              <h3>Innføring og opplæring i KI</h3>
               <p>Kom i gang med KI-verktøyene dere allerede har, med egne oppgaver som eksempler og enkle regler for trygg bruk.</p>
             </div>
           </article>
@@ -345,7 +362,7 @@
     <section id="trygg">
       <div class="wrap">
         <p class="eyebrow">Trygg bruk av KI</p>
-        <h2>Spørsmål vi ofte får</h2>
+        <h2>Det dere bør spørre om</h2>
         <div class="faq">
           <details>
             <summary>Hvor havner dataene våre?</summary>
