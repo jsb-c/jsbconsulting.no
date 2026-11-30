@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- MYK LANSERING: fjern denne linjen når domenet kobles til -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>JSB Consulting – KI og automatisering for små og mellomstore virksomheter</title>
+  <meta name="description" content="JSB Consulting hjelper små og mellomstore virksomheter i Innlandet og resten av Norge med KI, automatisering og integrasjoner. Faste priser, små steg og løsninger dere eier selv.">
+  <link rel="canonical" href="https://jsbconsulting.no/">
+  <meta property="og:title" content="JSB Consulting">
+  <meta property="og:description" content="Mindre manuelt arbeid, færre feil og bedre informasjonsflyt. Automatisering, integrasjoner og KI for små og mellomstore virksomheter.">
+  <meta property="og:url" content="https://jsbconsulting.no/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jsbconsulting.no/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f5f2ec">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232f4636'/%3E%3Cpath d='M10 20c0-6 5-10 12-10-1 7-5 11-12 10z' fill='%23f5f2ec'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f5f2ec;
+      --bg-soft: #ece7de;
+      --text: #24291f;
+      --muted: #5f6558;
+      --accent: #2f4636;
+      --accent-soft: #7d8b6a;
+      --line: #d9d2c5;
+      --hill-far: #dfe3d3;
+      --hill-near: #e8e6da;
+      --tree: #9aa68a;
+      --sky-top: #e9ece2;
+      --sky-bottom: #f3efe4;
+      --sun: #e7cf9a;
+      --hill-1: #c9d1bb;
+      --hill-2: #a9b796;
+      --hill-3: #6f8361;
+      --tree-dark: #3e5241;
+      --lake-top: #b9c8c4;
+      --lake-bottom: #d5ddd6;
+      --max: 980px;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1d18;
+        --bg-soft: #22261f;
+        --text: #e9e6de;
+        --muted: #a9ab9f;
+        --accent: #a9bf94;
+        --accent-soft: #8d9a7b;
+        --line: #343a2f;
+        --hill-far: #263022;
+        --hill-near: #20261d;
+        --tree: #3d4a36;
+        --sky-top: #20271f;
+        --sky-bottom: #2a3127;
+        --sun: #8a7a52;
+        --hill-1: #34402f;
+        --hill-2: #3f4d38;
+        --hill-3: #4d5e44;
+        --tree-dark: #26321f;
+        --lake-top: #2f3a38;
+        --lake-bottom: #384441;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; }
+    .brand svg { width: 28px; height: 28px; flex: none; }
+    .brand span { font-family: var(--serif); font-size: 1.25rem; letter-spacing: .01em; }
+    nav a { margin-left: 28px; color: var(--muted); text-decoration: none; font-size: .95rem; }
+    nav a:hover { color: var(--accent); }
+    @media (max-width: 680px) { nav a:not(:last-child) { display: none; } nav a { margin-left: 0; } }
+
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -.005em; }
+    .hero { padding: 48px 0 0; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: center; padding-bottom: 40px; }
+    @media (max-width: 820px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } .landscape { max-width: 340px; } }
+    .landscape { margin: 0; }
+    .landscape svg { width: 100%; aspect-ratio: 1 / 1.08; display: block; border-radius: 220px 220px 16px 16px; }
+    .person { display: flex; align-items: center; gap: 16px; margin: 0 0 28px; }
+    .person img { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; object-position: 50% 15%; background: var(--hill-far); flex: none; }
+    .person strong { display: block; font-weight: 600; }
+    .person span { color: var(--muted); font-size: .92rem; }
+    .hero p.eyebrow { font-size: .8rem; margin-bottom: 18px; }
+    @media (max-width: 560px) { .landscape { display: none; } .link-quiet { margin-left: 0; display: block; } }
+    .ridge { display: block; width: 100%; height: 90px; }
+    .intro-personal { background: var(--hill-near); border-top: none; padding-top: 24px; }
+    .personal blockquote { font-family: var(--serif); font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.3; margin: 0 0 28px; max-width: 28ch; color: var(--text); }
+    .personal p { max-width: 60ch; color: var(--muted); }
+    mark.todo { background: #f3dc8a; color: #3a3000; padding: 1px 4px; border-radius: 3px; }
+    .hero h1 { font-size: clamp(2.1rem, 4.4vw, 3.1rem); line-height: 1.14; margin: 0 0 28px; max-width: 20ch; }
+    .hero p { font-size: 1.2rem; color: var(--muted); max-width: 54ch; margin: 0 0 40px; }
+    .btn {
+      display: inline-block; background: var(--accent); color: var(--bg); padding: 13px 26px;
+      border-radius: 999px; text-decoration: none; font-size: .98rem;
+    }
+    .btn:hover { opacity: .9; }
+    .link-quiet { display: inline-block; margin: 12px 0 0 22px; color: var(--text); font-size: .98rem; white-space: nowrap; }
+
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    .eyebrow { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-soft); margin: 0 0 14px; }
+    h2 { font-size: clamp(1.7rem, 3.4vw, 2.2rem); line-height: 1.2; margin: 0 0 20px; max-width: 22ch; }
+    .lede { color: var(--muted); max-width: 58ch; margin: 0 0 32px; }
+
+    .problems { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 48px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .problems li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+
+    .services { display: grid; gap: 0; }
+    .service { display: grid; grid-template-columns: 64px 1fr; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .service:first-child { border-top: 1px solid var(--line); }
+    .service .no { font-family: var(--serif); font-size: 1.1rem; color: var(--accent-soft); padding-top: 2px; }
+    .service h3 { font-size: 1.4rem; margin: 0 0 6px; }
+    .service p { margin: 0; color: var(--muted); max-width: 62ch; }
+    @media (max-width: 560px) { .service { grid-template-columns: 1fr; } }
+
+    .steps { display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .steps h3 { font-size: 1.15rem; margin: 0 0 8px; }
+    .steps p { margin: 0; color: var(--muted); font-size: .97rem; }
+    .steps .no { display: block; width: 36px; height: 36px; border: 1px solid var(--accent-soft); border-radius: 50%; text-align: center; line-height: 34px; font-family: var(--serif); color: var(--accent); margin-bottom: 16px; }
+
+    .steps.ki { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px 36px; margin-top: 32px; }
+    .steps.ki h3 { padding-top: 14px; border-top: 1px solid var(--accent-soft); }
+    .note { margin: 32px 0 0; color: var(--muted); font-style: italic; max-width: 60ch; }
+    .about p { max-width: 60ch; color: var(--muted); }
+
+    section.contact { background: var(--bg-soft); border-top: none; }
+    .contact h2 { max-width: 20ch; }
+    .contact .mail { font-family: var(--serif); font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+    .contact .meta { margin-top: 36px; color: var(--muted); font-size: .95rem; }
+
+    footer { padding: 32px 0 40px; color: var(--muted); font-size: .88rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+
+    .nav-cta { border: 1px solid var(--accent); color: var(--accent) !important; padding: 7px 16px; border-radius: 999px; }
+    .price { display: inline-block; margin-top: 10px; font-size: .92rem; color: var(--accent); font-weight: 600; }
+    .fineprint { margin: 28px 0 0; color: var(--muted); font-size: .92rem; max-width: 62ch; }
+    .examples { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+    .example { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+    .example .tag { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-soft); }
+    .example h3 { font-size: 1.2rem; margin: 6px 0 14px; }
+    .example dl { margin: 0; }
+    .example dt { font-weight: 600; font-size: .9rem; margin-top: 10px; }
+    .example dd { margin: 2px 0 0; color: var(--muted); font-size: .95rem; }
+    section.soft { background: var(--bg-soft); border-top: none; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+    @media (max-width: 820px) { .about-grid { grid-template-columns: 1fr; gap: 32px; } }
+    .about-grid > div > p { color: var(--muted); max-width: 60ch; }
+    .contact-card { border-left: 2px solid var(--accent-soft); padding-left: 24px; }
+    .contact-card p { color: var(--muted); font-size: .95rem; margin: 0 0 12px; }
+    .contact-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: start; }
+    @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; } }
+    .form { display: grid; gap: 16px; }
+    .form label { display: grid; gap: 6px; font-size: .92rem; font-weight: 600; }
+    .form .opt { font-weight: 400; color: var(--muted); }
+    .form input, .form textarea { font: inherit; font-weight: 400; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); }
+    .form input:focus, .form textarea:focus { outline: 2px solid var(--accent-soft); outline-offset: 1px; border-color: transparent; }
+    .form .btn { justify-self: start; border: none; cursor: pointer; font: inherit; }
+    .form-note { margin: 0; font-size: .85rem; color: var(--muted); }
+    .form-status { margin: 0; font-size: .92rem; color: var(--accent); min-height: 1.4em; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .contact-side h3 { font-size: 1.15rem; margin: 0 0 6px; }
+    .contact-side h3:not(:first-child) { margin-top: 32px; }
+    .contact-side p { color: var(--muted); margin: 0 0 14px; }
+    .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    .booking-embed { margin-top: 48px; }
+    .booking-embed iframe { width: 100%; height: 640px; border: 0; border-radius: 14px; background: var(--bg); }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin-top: 8px; }
+    footer a { color: var(--muted); }
+    .tech { margin-top: 36px; }
+    .tech-label { font-size: .85rem; color: var(--muted); margin: 0 0 12px; }
+    .tech ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tech li { border: 1px solid var(--accent-soft); border-radius: 999px; padding: 5px 14px; font-size: .88rem; color: var(--text); background: var(--bg); }
+    .faq { border-top: 1px solid var(--line); max-width: 760px; }
+    .faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+    .faq summary { cursor: pointer; font-family: var(--serif); font-size: 1.2rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--accent-soft); font-family: var(--sans); }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { color: var(--muted); margin: 12px 0 4px; max-width: 64ch; }
+    @media (max-width: 560px) { .hero .link-quiet { margin-left: 0; display: block; } }
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"JSB Consulting","url":"https://jsbconsulting.no/","email":"post@jsbconsulting.no","areaServed":"NO","address":{"@type":"PostalAddress","addressRegion":"Innlandet","addressCountry":"NO"},"taxID":"936502350","description":"KI, automatisering og integrasjoner for små og mellomstore virksomheter."}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#" aria-label="JSB Consulting, til toppen">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/><path d="M10 21c0-6.5 5-10.5 12-10.5-1 7.5-5 11.5-12 10.5z" fill="var(--accent)"/></svg>
+        <span>JSB Consulting</span>
+      </a>
+      <nav>
+        <a href="#hva">Hva vi gjør</a>
+        <a href="#tjenester">Tjenester</a>
+        <a href="#eksempler">Eksempler</a>
+        <a href="#om">Om oss</a>
+        <a class="nav-cta" href="#kontakt">Book en prat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="border-top:none">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Automatisering og KI · Innlandet</p>
+          <h1>KI og automatisering for små og mellomstore virksomheter.</h1>
+          <p>Vi finner arbeidsoppgavene som stjeler tid, og løser dem med automatisering, integrasjoner og KI. I små steg, til fast pris, uten store IT-prosjekter.</p>
+          <a class="btn" href="#kontakt">Book en uforpliktende prat</a>
+          <a class="link-quiet" href="#tjenester">Se tjenestene</a>
+        </div>
+        <figure class="landscape" aria-hidden="true">
+          <svg viewBox="0 0 400 432" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)"/><stop offset="1" stop-color="var(--sky-bottom)"/></linearGradient>
+              <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--lake-top)"/><stop offset="1" stop-color="var(--lake-bottom)"/></linearGradient>
+            </defs>
+            <rect width="400" height="432" fill="url(#sky)"/>
+            <circle cx="268" cy="150" r="38" fill="var(--sun)"/>
+            <path d="M0 236 C60 196 110 182 170 200 S280 168 330 180 S380 196 400 190 V432 H0Z" fill="var(--hill-1)"/>
+            <path d="M0 268 C70 240 140 236 210 252 S330 236 400 246 V432 H0Z" fill="var(--hill-2)"/>
+            <rect y="292" width="400" height="56" fill="url(#lake)"/>
+            <g stroke="var(--sky-bottom)" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M60 308h60M210 318h80M120 330h50M300 304h40"/></g>
+            <path d="M0 340 C80 326 160 330 240 342 S350 352 400 344 V432 H0Z" fill="var(--hill-3)"/>
+            <g fill="var(--tree-dark)">
+              <path d="M40 352 l14 -56 l14 56z"/><path d="M62 356 l11 -42 l11 42z"/><path d="M84 350 l16 -66 l16 66z"/>
+              <path d="M318 352 l12 -48 l12 48z"/><path d="M338 356 l15 -62 l15 62z"/>
+            </g>
+          </svg>
+        </figure>
+      </div>
+      <svg class="ridge" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 110 C120 80 220 60 340 78 S560 120 700 92 S930 40 1060 62 S1300 110 1440 84 V160 H0Z" fill="var(--hill-far)"/>
+        <path d="M0 130 C160 108 300 100 450 116 S740 146 900 124 S1190 98 1440 120 V160 H0Z" fill="var(--hill-near)"/>
+        <g fill="var(--tree)">
+          <path d="M1180 112 l8 -28 l8 28z"/><path d="M1198 116 l6 -20 l6 20z"/><path d="M1212 114 l9 -32 l9 32z"/>
+          <path d="M240 118 l7 -24 l7 24z"/><path d="M256 120 l5 -16 l5 16z"/>
+        </g>
+      </svg>
+    </section>
+
+    <section id="hva" class="intro-personal">
+      <div class="wrap">
+        <p class="eyebrow">Hva vi gjør</p>
+        <h2>Mindre manuelt arbeid. Mer tid til det som betyr noe.</h2>
+        <div class="steps ki">
+          <div><h3>Lese og hente ut</h3><p>Fakturaer, bestillinger og skjemaer leses automatisk og havner i riktig system.</p></div>
+          <div><h3>Sortere og fordele</h3><p>E-post og henvendelser sorteres og sendes til rett person, med forslag til svar.</p></div>
+          <div><h3>Koble sammen systemer</h3><p>Data flyter mellom regnskap, CRM og regneark i stedet for å kopieres for hånd.</p></div>
+          <div><h3>Oppsummere og finne svar</h3><p>Rapporter lages av seg selv, og ansatte finner svar i egne rutiner og dokumenter.</p></div>
+        </div>
+        <p class="note">Ikke alt trenger KI. Er vanlig automatisering enklere og rimeligere, anbefaler vi det.</p>
+        <div class="tech">
+          <p class="tech-label">Vi bygger på verktøy dere kanskje allerede har</p>
+          <ul>
+            <li>Microsoft 365</li><li>Google Workspace</li><li>Make</li><li>ChatGPT</li><li>Claude</li><li>Microsoft Copilot</li><li>Regnskaps- og CRM-systemer</li><li>API-integrasjoner</li><li>PostgreSQL</li><li>Supabase</li><li>MCP for KI-agenter</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tjenester">
+      <div class="wrap">
+        <p class="eyebrow">Tjenester</p>
+        <h2>Små, tydelige steg</h2>
+        <div class="services">
+          <article class="service">
+            <span class="no">01</span>
+            <div>
+              <h3>Prosesskartlegging</h3>
+              <p>Vi finner hvor tiden går og hva som lønner seg å forbedre først.</p>
+            </div>
+          </article>
+          <article class="service">
+            <span class="no">02</span>
+            <div>
+              <h3>Første automatisering</h3>
+              <p>Én arbeidsprosess automatisert, testet, dokumentert og overlevert.</p>
+            </div>
+          </article>
+          <article class="service">
+            <span class="no">03</span>
+            <div>
+              <h3>KI-pilot</h3>
+              <p>KI testet på én konkret oppgave med egne data, målt og vurdert.</p>
+            </div>
+          </article>
+          <article class="service">
+            <span class="no">04</span>
+            <div>
+              <h3>Drift og forvaltning</h3>
+              <p>Overvåking, feilretting og små forbedringer, slik at løsningen fortsetter å virke.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="eksempler" class="soft">
+      <div class="wrap">
+        <p class="eyebrow">Eksempler</p>
+        <h2>Slik kan det se ut i praksis</h2>
+        <p class="lede">Illustrasjoner av typiske oppgaver, ikke kundehistorier.</p>
+        <div class="examples">
+          <article class="example">
+            <span class="tag">Økonomi</span>
+            <h3>Fakturaer i innboksen</h3>
+            <dl>
+              <dt>I dag</dt><dd>Lastes ned og registreres for hånd.</dd>
+              <dt>Med løsning</dt><dd>Leses automatisk og sendes til regnskap. Avvik går til en person.</dd>
+            </dl>
+          </article>
+          <article class="example">
+            <span class="tag">Anbud</span>
+            <h3>Store anbudsunderlag</h3>
+            <dl>
+              <dt>I dag</dt><dd>Hundrevis av sider leses for å finne krav og frister.</dd>
+              <dt>Med løsning</dt><dd>KI lager en sjekkliste over krav og frister, med kildehenvisning.</dd>
+            </dl>
+          </article>
+          <article class="example">
+            <span class="tag">Salg</span>
+            <h3>Henvendelser fra nettsiden</h3>
+            <dl>
+              <dt>I dag</dt><dd>Følges opp manuelt, og noen blir liggende.</dd>
+              <dt>Med løsning</dt><dd>Registreres i CRM, kunden får svar og riktig person varsles.</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trygg">
+      <div class="wrap">
+        <p class="eyebrow">Trygg bruk av KI</p>
+        <h2>Spørsmål vi ofte får</h2>
+        <div class="faq">
+          <details>
+            <summary>Hvor havner dataene våre?</summary>
+            <p>Dere får et kort notat om hvilke data løsningen bruker og hvor de behandles før vi bygger noe. Vi foretrekker behandling i EU/EØS og vilkår der dataene ikke brukes til å trene KI-modeller, og inngår databehandleravtale ved behov.</p>
+          </details>
+          <details>
+            <summary>Hvem eier løsningen, og blir vi avhengige av dere?</summary>
+            <p>Dere eier den. Den bygges på deres egne kontoer og systemer, med dokumentasjon som gjør at dere eller andre kan overta.</p>
+          </details>
+          <details>
+            <summary>Hva skjer hvis noe slutter å virke?</summary>
+            <p>Alle løsninger har varsling ved feil og 30 dagers feilretting. Deretter kan dere velge driftsavtale eller hjelp ved behov.</p>
+          </details>
+          <details>
+            <summary>Hva koster det etterpå?</summary>
+            <p>Løpende kostnader, som lisenser og bruk av KI-tjenester, står alltid som eget punkt i tilbudet.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="om">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">Om oss</p>
+          <h2>Lokalt forankret, for hele Norge</h2>
+          <p>JSB Consulting holder til i Innlandet og hjelper virksomheter i hele Norge, på stedet og digitalt. Vi kombinerer teknisk IT-kompetanse med forretningsforståelse, og vi velger enkle løsninger som er rimelige å drifte.</p>
+        </div>
+        <div class="contact-card">
+          <div class="person">
+            <img src="jorn.png" alt="Jørn Sundal-Bøhren" width="400" height="400">
+            <div><strong>Jørn Sundal-Bøhren</strong><span>Grunnlegger og din kontaktperson</span></div>
+          </div>
+          <p>Har jobbet med IT siden 2012, blant annet med datasikkerhet i KeepItSafe, løsningssalg i Commaxx og key account management i Ikomm, og med KI og automatisering i anbudsarbeid.</p>
+          <p><a href="https://www.linkedin.com/in/jornsundal/" rel="noopener">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="contact">
+      <div class="wrap">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Fortell kort hva som tar tid i dag</h2>
+        <p class="lede">Så tar vi en uforpliktende prat om hva som kan gjøres, digitalt eller over en kopp kaffe.</p>
+        <div class="contact-grid">
+          <form id="kontaktskjema" class="form" method="POST" novalidate>
+            <label>Navn<input name="navn" autocomplete="name" required></label>
+            <label>E-post<input name="email" type="email" autocomplete="email" required></label>
+            <label><span>Virksomhet <span class="opt">(valgfritt)</span></span><input name="virksomhet" autocomplete="organization"></label>
+            <label>Hva bruker dere mye tid på?<textarea name="melding" rows="5" required></textarea></label>
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="_t" value="">
+            <p class="form-note">Vi bruker opplysningene bare til å svare deg. Les mer i <a href="personvern.html">personvernerklæringen</a>.</p>
+            <button class="btn" type="submit">Send</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="contact-side">
+            <h3>Book en prat direkte</h3>
+            <p>Velg et tidspunkt som passer, så får du en kalenderinvitasjon med lenke til videomøte.</p>
+            <a class="btn ghost" data-booking href="mailto:post@jsbconsulting.no?subject=Book%20en%20uforpliktende%20prat">Se ledige tider</a>
+            <h3>Eller send e-post</h3>
+            <p><a class="mail" href="mailto:post@jsbconsulting.no">post@jsbconsulting.no</a></p>
+          </div>
+        </div>
+        <div id="booking-embed" class="booking-embed" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> JSB Consulting · Org.nr. 936 502 350<!-- ADRESSE: legg inn forretningsadresse når den er oppdatert i Brønnøysund etter flyttingen --></span>
+      <span><a href="personvern.html">Personvern</a> · Ingen informasjonskapsler eller sporing.</span>
+    </div>
+  </footer>
+  <script>
+    /* KONFIGURASJON – fyll inn når tjenestene er opprettet. Ingen hemmeligheter her: begge verdiene er laget for å være offentlige. */
+    const CONFIG = {
+      // Google Kalender → bookingside → Del → Innebygging på nettsted → adressen i iframe (uten ?gv=true)
+      bookingUrl: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1VxtEoqwmFfqQ6luPPZQiHiRY4QU4k-KuMpx3YyhuRc4lpMKVdNYZDsUSQ-dprQ4ML401DO9n3',
+      // Google Apps Script → Implementer → Nettapp-URL (slutter på /exec). Se skjema-apps-script.gs.
+      skjemaUrl: ''
+    };
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Booking: pek alle booking-knapper til bookingsiden, og vis den innebygd under kontaktskjemaet.
+    if (CONFIG.bookingUrl) {
+      // Kalenderen lastes først når noen klikker, så Google ikke kontaktes ved vanlig sidevisning.
+      const embed = CONFIG.bookingUrl.includes('/appointments/schedules/');
+      const box = document.getElementById('booking-embed');
+      document.querySelectorAll('[data-booking]').forEach(a => {
+        a.href = CONFIG.bookingUrl; a.target = '_blank'; a.rel = 'noopener';
+        if (!embed) return;
+        a.addEventListener('click', e => {
+          if (window.innerWidth < 700) return; // mobil: åpne i ny fane
+          e.preventDefault();
+          if (!box.firstChild) {
+            const f = document.createElement('iframe');
+            f.src = CONFIG.bookingUrl + (CONFIG.bookingUrl.includes('?') ? '&' : '?') + 'gv=true';
+            f.title = 'Book en uforpliktende prat';
+            box.appendChild(f);
+          }
+          box.hidden = false;
+          box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    }
+
+    // Kontaktskjema: sendes til vår egen Google Apps Script-funksjon når URL er satt, ellers åpnes en ferdig utfylt e-post.
+    const form = document.getElementById('kontaktskjema');
+    form.elements._t.value = Date.now();
+    const status = form.querySelector('.form-status');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) { status.textContent = 'Fyll inn navn, e-post og hva det gjelder.'; form.reportValidity(); return; }
+      const d = new FormData(form);
+      if (d.get('_gotcha')) return;
+      if (!CONFIG.skjemaUrl) {
+        const body = `${d.get('melding')}\n\n${d.get('navn')}${d.get('virksomhet') ? ', ' + d.get('virksomhet') : ''}\n${d.get('email')}`;
+        location.href = 'mailto:post@jsbconsulting.no?subject=' + encodeURIComponent('Henvendelse fra nettsiden') + '&body=' + encodeURIComponent(body);
+        return;
+      }
+      const btn = form.querySelector('button'); btn.disabled = true; status.textContent = 'Sender …';
+      try {
+        const r = await fetch(CONFIG.skjemaUrl, { method: 'POST', body: new URLSearchParams(d) });
+        const res = await r.json();
+        if (!res.ok) throw new Error(res.error || r.status);
+        form.reset(); status.textContent = 'Takk! Vi tar kontakt så snart vi kan.';
+      } catch (err) {
+        status.textContent = 'Noe gikk galt. Send gjerne en e-post til post@jsbconsulting.no i stedet.';
+      } finally { btn.disabled = false; }
+    });
+  </script>
+</body>
+</html>
