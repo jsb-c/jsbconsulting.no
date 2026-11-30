@@ -157,7 +157,11 @@
     .proof li::before { content: "✓"; color: var(--accent); margin-right: 8px; }
     .example { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
     .example .tag { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-soft); }
-    .example h3 { font-size: 1.2rem; margin: 6px 0 14px; }
+    .example { display: flex; flex-direction: column; border-top: 3px solid var(--accent-soft); }
+    .example h3 { font-size: 1.35rem; line-height: 1.25; margin: 8px 0 12px; }
+    .example > p { margin: 0 0 18px; color: var(--muted); font-size: .98rem; }
+    .example .kind { margin-top: auto; font-size: .85rem; font-weight: 600; color: var(--accent); }
+    .example .kind::before { content: "Løses med: "; font-weight: 400; color: var(--muted); }
     .example dl { margin: 0; }
     .example dt { font-weight: 600; font-size: .9rem; margin-top: 10px; }
     .example dd { margin: 2px 0 0; color: var(--muted); font-size: .95rem; }
@@ -211,7 +215,7 @@
         <span>JSB Consulting</span>
       </a>
       <nav>
-        <a href="#hva">Hva vi gjør</a>
+        <a href="#hva">Eksempler</a>
         <a href="#tjenester">Tjenester</a>
         <a href="#om">Om oss</a>
         <a class="nav-cta" href="#kontakt">Book en prat</a>
@@ -266,41 +270,33 @@
 
     <section id="hva" class="intro-personal">
       <div class="wrap">
-        <p class="eyebrow">Hva vi gjør</p>
-        <h2>Slik kan det se ut i praksis</h2>
-        <p class="lede">Fire typiske oppgaver, slik de ofte løses i dag og med en løsning på plass. Eksemplene er illustrasjoner, ikke kundehistorier.</p>
+        <p class="eyebrow">Eksempler</p>
+        <h2>Kjenner dere igjen noe av dette?</h2>
+        <p class="lede">Typiske oppgaver vi kan ta bort. Eksemplene er illustrasjoner, ikke kundehistorier.</p>
         <div class="examples">
           <article class="example">
             <span class="tag">Økonomi</span>
-            <h3>Fakturaer i innboksen</h3>
-            <dl>
-              <dt>I dag</dt><dd>Lastes ned og registreres for hånd.</dd>
-              <dt>Med løsning</dt><dd>Leses automatisk og sendes til regnskap. Avvik går til en person.</dd>
-            </dl>
+            <h3>Fakturaer som tastes inn for hånd</h3>
+            <p>Fakturaer fra e-post leses automatisk, kontrolleres og føres i regnskapet. Bare avvikene havner hos en person.</p>
+            <span class="kind">Automatisering</span>
           </article>
           <article class="example">
             <span class="tag">Anbud</span>
-            <h3>Store anbudsunderlag</h3>
-            <dl>
-              <dt>I dag</dt><dd>Hundrevis av sider leses for å finne krav og frister.</dd>
-              <dt>Med løsning</dt><dd>KI lager en sjekkliste over krav og frister, med kildehenvisning.</dd>
-            </dl>
+            <h3>Hundrevis av sider anbudsunderlag</h3>
+            <p>KI går gjennom underlaget og lager en sjekkliste over krav, frister og forbehold, med henvisning til hvor det står.</p>
+            <span class="kind">KI</span>
           </article>
           <article class="example">
             <span class="tag">Salg</span>
-            <h3>Henvendelser fra nettsiden</h3>
-            <dl>
-              <dt>I dag</dt><dd>Følges opp manuelt, og noen blir liggende.</dd>
-              <dt>Med løsning</dt><dd>Registreres i CRM, kunden får svar og riktig person varsles.</dd>
-            </dl>
+            <h3>Henvendelser som blir liggende</h3>
+            <p>Hver henvendelse havner i CRM, kunden får bekreftelse med en gang, og riktig person blir varslet.</p>
+            <span class="kind">Integrasjon</span>
           </article>
           <article class="example">
             <span class="tag">Drift</span>
-            <h3>Planlegging i regneark</h3>
-            <dl>
-              <dt>I dag</dt><dd>Oppdrag og folk planlegges i et regneark som bare én person har oversikt over.</dd>
-              <dt>Med løsning</dt><dd>Et enkelt program der alle ser plan, status og endringer, også på mobilen.</dd>
-            </dl>
+            <h3>Planlegging i et regneark bare én forstår</h3>
+            <p>Et enkelt program der alle ser plan, status og endringer, på PC og mobil.</p>
+            <span class="kind">Skreddersydd programvare</span>
           </article>
         </div>
         <p class="note">Ikke alt trenger KI. Er vanlig automatisering enklere og rimeligere, anbefaler vi det.</p>
