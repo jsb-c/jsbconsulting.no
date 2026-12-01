@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- MYK LANSERING: fjern denne linjen når domenet kobles til -->
   <meta name="robots" content="noindex, nofollow">
-  <title>JSB Consulting – KI og automatisering for små og mellomstore virksomheter</title>
-  <meta name="description" content="JSB Consulting hjelper små og mellomstore virksomheter i Innlandet og resten av Norge med KI, automatisering og integrasjoner. Faste priser, små steg og løsninger dere eier selv.">
+  <title>JSB Consulting – kunstig intelligens (KI) og automatisering for små og mellomstore virksomheter</title>
+  <meta name="description" content="JSB Consulting hjelper små og mellomstore virksomheter i Innlandet og resten av Norge med kunstig intelligens (KI), automatisering, integrasjoner, skreddersydd programvare og opplæring. Forutsigbare priser, små steg og løsninger dere eier selv.">
   <link rel="canonical" href="https://jsbconsulting.no/">
   <meta property="og:title" content="JSB Consulting">
-  <meta property="og:description" content="Mindre manuelt arbeid, færre feil og bedre informasjonsflyt. Automatisering, integrasjoner og KI for små og mellomstore virksomheter.">
+  <meta property="og:description" content="Mindre rutinearbeid, mer tid til det som skaper verdi. Automatisering, KI og skreddersydd programvare for små og mellomstore virksomheter.">
   <meta property="og:url" content="https://jsbconsulting.no/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://jsbconsulting.no/og.png">
@@ -151,10 +151,17 @@
     .nav-cta { border: 1px solid var(--accent); color: var(--accent) !important; padding: 7px 16px; border-radius: 999px; }
     .price { display: inline-block; margin-top: 10px; font-size: .92rem; color: var(--accent); font-weight: 600; }
     .fineprint { margin: 28px 0 0; color: var(--muted); font-size: .92rem; max-width: 62ch; }
-    .examples { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+    .examples { display: grid; gap: 24px; grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 700px) { .examples { grid-template-columns: 1fr; } }
+    .proof { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .92rem; color: var(--muted); }
+    .proof li::before { content: "✓"; color: var(--accent); margin-right: 8px; }
     .example { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
     .example .tag { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-soft); }
-    .example h3 { font-size: 1.2rem; margin: 6px 0 14px; }
+    .example { display: flex; flex-direction: column; border-top: 3px solid var(--accent-soft); }
+    .example h3 { font-size: 1.35rem; line-height: 1.25; margin: 8px 0 12px; }
+    .example > p { margin: 0 0 18px; color: var(--muted); font-size: .98rem; }
+    .example .kind { margin-top: auto; font-size: .85rem; font-weight: 600; color: var(--accent); }
+    .example .kind::before { content: "Løses med: "; font-weight: 400; color: var(--muted); }
     .example dl { margin: 0; }
     .example dt { font-weight: 600; font-size: .9rem; margin-top: 10px; }
     .example dd { margin: 2px 0 0; color: var(--muted); font-size: .95rem; }
@@ -208,9 +215,8 @@
         <span>JSB Consulting</span>
       </a>
       <nav>
-        <a href="#hva">Hva vi gjør</a>
+        <a href="#hva">Eksempler</a>
         <a href="#tjenester">Tjenester</a>
-        <a href="#eksempler">Eksempler</a>
         <a href="#om">Om oss</a>
         <a class="nav-cta" href="#kontakt">Book en prat</a>
       </nav>
@@ -222,10 +228,15 @@
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Automatisering og KI · Innlandet</p>
-          <h1>KI og automatisering for små og mellomstore virksomheter.</h1>
-          <p>Vi finner arbeidsoppgavene som stjeler tid, og løser dem med automatisering, integrasjoner og KI. I små steg, til fast pris, uten store IT-prosjekter.</p>
+          <h1>Mindre rutinearbeid. Mer tid til det som skaper verdi.</h1>
+          <p>Vi hjelper små og mellomstore virksomheter med å fjerne manuelle oppgaver ved hjelp av automatisering, KI og skreddersydd programvare. I små steg, uten store IT-prosjekter.</p>
           <a class="btn" href="#kontakt">Book en uforpliktende prat</a>
           <a class="link-quiet" href="#tjenester">Se tjenestene</a>
+          <ul class="proof">
+            <li>Forutsigbare priser</li>
+            <li>Dere eier løsningen</li>
+            <li>Bygget på verktøy dere har</li>
+          </ul>
         </div>
         <figure class="landscape" aria-hidden="true">
           <svg viewBox="0 0 400 432" preserveAspectRatio="xMidYMid slice">
@@ -259,13 +270,34 @@
 
     <section id="hva" class="intro-personal">
       <div class="wrap">
-        <p class="eyebrow">Hva vi gjør</p>
-        <h2>Mindre manuelt arbeid. Mer tid til det som betyr noe.</h2>
-        <div class="steps ki">
-          <div><h3>Lese og hente ut</h3><p>Fakturaer, bestillinger og skjemaer leses automatisk og havner i riktig system.</p></div>
-          <div><h3>Sortere og fordele</h3><p>E-post og henvendelser sorteres og sendes til rett person, med forslag til svar.</p></div>
-          <div><h3>Koble sammen systemer</h3><p>Data flyter mellom regnskap, CRM og regneark i stedet for å kopieres for hånd.</p></div>
-          <div><h3>Oppsummere og finne svar</h3><p>Rapporter lages av seg selv, og ansatte finner svar i egne rutiner og dokumenter.</p></div>
+        <p class="eyebrow">Eksempler</p>
+        <h2>Kjenner dere igjen noe av dette?</h2>
+        <p class="lede">Typiske oppgaver vi kan ta bort. Eksemplene er illustrasjoner, ikke kundehistorier.</p>
+        <div class="examples">
+          <article class="example">
+            <span class="tag">Økonomi</span>
+            <h3>Fakturaer som tastes inn for hånd</h3>
+            <p>Fakturaer fra e-post leses automatisk, kontrolleres og føres i regnskapet. Bare avvikene havner hos en person.</p>
+            <span class="kind">Automatisering</span>
+          </article>
+          <article class="example">
+            <span class="tag">Kunnskap</span>
+            <h3>Svar som ligger begravd i dokumenter</h3>
+            <p>Ansatte spør en KI-assistent og får svar fra egne rutiner, avtaler og håndbøker, med lenke til kilden.</p>
+            <span class="kind">KI</span>
+          </article>
+          <article class="example">
+            <span class="tag">Salg</span>
+            <h3>Henvendelser som blir liggende</h3>
+            <p>Hver henvendelse havner i CRM, kunden får bekreftelse med en gang, og riktig person blir varslet.</p>
+            <span class="kind">Integrasjon</span>
+          </article>
+          <article class="example">
+            <span class="tag">Programvare</span>
+            <h3>Dyre lisenser for funksjoner ingen bruker</h3>
+            <p>Et program som gjør akkurat det dere trenger, uten å betale for hundrevis av funksjoner dere aldri tar i bruk.</p>
+            <span class="kind">Skreddersydd programvare</span>
+          </article>
         </div>
         <p class="note">Ikke alt trenger KI. Er vanlig automatisering enklere og rimeligere, anbefaler vi det.</p>
         <div class="tech">
@@ -280,7 +312,8 @@
     <section id="tjenester">
       <div class="wrap">
         <p class="eyebrow">Tjenester</p>
-        <h2>Små, tydelige steg</h2>
+        <h2>Tydelige steg</h2>
+        <p class="lede">Start med en kartlegging, eller gå rett på én konkret oppgave. Hvert steg har en forutsigbar pris og et tydelig resultat.</p>
         <div class="services">
           <article class="service">
             <span class="no">01</span>
@@ -292,66 +325,40 @@
           <article class="service">
             <span class="no">02</span>
             <div>
-              <h3>Første automatisering</h3>
-              <p>Én arbeidsprosess automatisert, testet, dokumentert og overlevert.</p>
+              <h3>Automatisering og KI</h3>
+              <p>Én konkret oppgave løst med automatisering eller KI, testet på egne data, dokumentert og overlevert.</p>
             </div>
           </article>
           <article class="service">
             <span class="no">03</span>
             <div>
-              <h3>KI-pilot</h3>
-              <p>KI testet på én konkret oppgave med egne data, målt og vurdert.</p>
+              <h3>Skreddersydd programvare</h3>
+              <p>Når ferdige systemer bare nesten passer, eller koster mye for funksjoner dere ikke bruker, lager vi et program som gjør akkurat det dere trenger. Dere eier det selv.</p>
             </div>
           </article>
           <article class="service">
             <span class="no">04</span>
             <div>
+              <h3>Innføring og opplæring i KI</h3>
+              <p>Kom i gang med KI-verktøyene dere allerede har, med egne oppgaver som eksempler og enkle regler for trygg bruk.</p>
+            </div>
+          </article>
+          <article class="service">
+            <span class="no">05</span>
+            <div>
               <h3>Drift og forvaltning</h3>
-              <p>Overvåking, feilretting og små forbedringer, slik at løsningen fortsetter å virke.</p>
+              <p>Overvåking, feilretting og små forbedringer etter levering.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="eksempler" class="soft">
-      <div class="wrap">
-        <p class="eyebrow">Eksempler</p>
-        <h2>Slik kan det se ut i praksis</h2>
-        <p class="lede">Illustrasjoner av typiske oppgaver, ikke kundehistorier.</p>
-        <div class="examples">
-          <article class="example">
-            <span class="tag">Økonomi</span>
-            <h3>Fakturaer i innboksen</h3>
-            <dl>
-              <dt>I dag</dt><dd>Lastes ned og registreres for hånd.</dd>
-              <dt>Med løsning</dt><dd>Leses automatisk og sendes til regnskap. Avvik går til en person.</dd>
-            </dl>
-          </article>
-          <article class="example">
-            <span class="tag">Anbud</span>
-            <h3>Store anbudsunderlag</h3>
-            <dl>
-              <dt>I dag</dt><dd>Hundrevis av sider leses for å finne krav og frister.</dd>
-              <dt>Med løsning</dt><dd>KI lager en sjekkliste over krav og frister, med kildehenvisning.</dd>
-            </dl>
-          </article>
-          <article class="example">
-            <span class="tag">Salg</span>
-            <h3>Henvendelser fra nettsiden</h3>
-            <dl>
-              <dt>I dag</dt><dd>Følges opp manuelt, og noen blir liggende.</dd>
-              <dt>Med løsning</dt><dd>Registreres i CRM, kunden får svar og riktig person varsles.</dd>
-            </dl>
-          </article>
-        </div>
-      </div>
-    </section>
 
     <section id="trygg">
       <div class="wrap">
         <p class="eyebrow">Trygg bruk av KI</p>
-        <h2>Spørsmål vi ofte får</h2>
+        <h2>Det dere bør spørre om</h2>
         <div class="faq">
           <details>
             <summary>Hvor havner dataene våre?</summary>
@@ -365,10 +372,6 @@
             <summary>Hva skjer hvis noe slutter å virke?</summary>
             <p>Alle løsninger har varsling ved feil og 30 dagers feilretting. Deretter kan dere velge driftsavtale eller hjelp ved behov.</p>
           </details>
-          <details>
-            <summary>Hva koster det etterpå?</summary>
-            <p>Løpende kostnader, som lisenser og bruk av KI-tjenester, står alltid som eget punkt i tilbudet.</p>
-          </details>
         </div>
       </div>
     </section>
@@ -378,7 +381,7 @@
         <div>
           <p class="eyebrow">Om oss</p>
           <h2>Lokalt forankret, for hele Norge</h2>
-          <p>JSB Consulting holder til i Innlandet og hjelper virksomheter i hele Norge, på stedet og digitalt. Vi kombinerer teknisk IT-kompetanse med forretningsforståelse, og vi velger enkle løsninger som er rimelige å drifte.</p>
+          <p>JSB Consulting holder til i Innlandet og jobber med virksomheter i hele Norge, på stedet og digitalt. Vi velger enkle løsninger som er rimelige å drifte.</p>
         </div>
         <div class="contact-card">
           <div class="person">
